@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/gym-tracker/static/css/main.2c59f88c.css",
+    "main.js": "/gym-tracker/static/js/main.56711fd5.js",
+    "index.html": "/gym-tracker/index.html",
+    "main.2c59f88c.css.map": "/gym-tracker/static/css/main.2c59f88c.css.map",
+    "main.56711fd5.js.map": "/gym-tracker/static/js/main.56711fd5.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2c59f88c.css",
+    "static/js/main.56711fd5.js"
+  ]
+}
